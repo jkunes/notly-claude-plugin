@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "notly": {
+      "type": "http",
+      "url": "https://notly.page/mcp",
+      "headers": {
+        "Authorization": "Bearer ${NOTLY_API_TOKEN:-}"
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "notly",
+  "version": "1.0.0",
+  "description": "Notly for Claude Code: the Notly MCP server plus skills that save a note (/notly:zapis) or a task (/notly:ukol) and return a link to it.",
+  "author": {
+    "name": "Notly",
+    "url": "https://notly.page/claude-code?utm_source=claude-code-plugin&utm_medium=marketplace"
+  },
+  "homepage": "https://notly.page/claude-code?utm_source=claude-code-plugin&utm_medium=marketplace",
+  "repository": "https://github.com/jkunes/notly-claude-plugin",
+  "license": "MIT",
+  "keywords": ["notes", "tasks", "mcp", "notly"]
+}

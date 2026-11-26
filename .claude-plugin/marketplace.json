@@ -1,0 +1,25 @@
+{
+  "name": "notly",
+  "owner": {
+    "name": "Notly"
+  },
+  "metadata": {
+    "description": "Official Notly marketplace for Claude Code: notes and tasks over MCP.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "notly",
+      "source": "./",
+      "description": "Connect Claude Code to Notly (MCP) and save notes or tasks with /notly:zapis and /notly:ukol.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "keywords": [
+        "notes",
+        "tasks",
+        "mcp",
+        "notly"
+      ]
+    }
+  ]
+}
